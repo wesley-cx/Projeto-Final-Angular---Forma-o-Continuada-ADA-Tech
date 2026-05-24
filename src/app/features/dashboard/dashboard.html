@@ -1,0 +1,31 @@
+<div style="padding: 20px; font-family: sans-serif;">
+  <h2>Resumo Financeiro</h2>
+  
+  <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+    <app-card-resumo titulo="Saldo Atual" [valor]="saldoAtual" tipoCard="neutro"></app-card-resumo>
+    <app-card-resumo titulo="Entradas" [valor]="totalEntradas" tipoCard="positivo"></app-card-resumo>
+    <app-card-resumo titulo="Saídas" [valor]="totalSaidas" tipoCard="negativo"></app-card-resumo>
+  </div>
+
+  <app-formulario-registro (registroAdicionado)="adicionarNovoRegistro($event)"></app-formulario-registro>
+
+  <div style="margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+    <label style="font-weight: bold; margin-right: 10px;">Filtrar por Categoria: </label>
+    <select [(ngModel)]="categoriaFiltro" style="padding: 5px; border-radius: 4px;">
+      <option value="Todas">Todas</option>
+      <option value="renda">Renda</option>
+      <option value="estudos">Estudos</option>
+      <option value="aplicacao">Aplicação</option>
+    </select>
+  </div>
+
+  <app-tabela-registros 
+    [registros]="registrosFiltrados" 
+    (excluir)="excluirRegistro($event)">
+  </app-tabela-registros>
+
+  <app-painel-metas 
+    [totalEntradas]="totalEntradas" 
+    [totalSaidas]="totalSaidas">
+  </app-painel-metas>
+</div>
