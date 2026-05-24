@@ -20,5 +20,7 @@ Painel de Metas: Ferramenta de projeção inteligente que calcula o teto de gast
 
 Clone: git clone https://github.com/wesley-cx/Projeto-Final-Angular---Forma-o-Continuada-ADA-Tech.git
 
+![image alt) (https://github.com/wesley-cx/Projeto-Final-Angular---Forma-o-Continuada-ADA-Tech/blob/main/ED17574C-46D1-42EF-B6A5-5163F691B174.png?raw=true)
+
 👨‍💻 Desenvolvedor
 Wesley De Souza  | MBA em Tecnologia para Negócios (Data Science e Big Data)
