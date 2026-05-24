@@ -1,60 +1,24 @@
-# ControleFinanceiro
+Tecnologias Utilizadas
+Angular (Standalone Components): Arquitetura moderna baseada em componentes independentes.
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
+TypeScript: Garantindo tipagem forte e escalabilidade.
 
-## Development server
+RxJS: Utilizado para gestão de estado reativo e comunicação entre componentes via Service.
 
-To start a local development server, run:
+CSS Flexbox: Estrutura visual responsiva e organizada.
 
-```bash
-ng serve
-```
+LocalStorage: Persistência de dados local para manter o histórico de lançamentos.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+🛠️ Funcionalidades Principais
+Dashboard Financeiro: Resumo dinâmico de Saldo Atual, Entradas e Saídas.
 
-## Code scaffolding
+Gestão de Lançamentos: Formulário validado para inclusão e exclusão de transações.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Filtragem de Dados: Capacidade de segmentar o histórico financeiro por categorias específicas (Renda, Estudos, Aplicação).
 
-```bash
-ng generate component component-name
-```
+Painel de Metas: Ferramenta de projeção inteligente que calcula o teto de gastos baseado no perfil do usuário (Conservador, Moderado, Arrojado) e margem diária de consumo.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Clone: git clone https://github.com/wesley-cx/Projeto-Final-Angular---Forma-o-Continuada-ADA-Tech.git
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-# Projeto-Final-Angular---Forma-o-Continuada-ADA-Tech
+👨‍💻 Desenvolvedor
+Wesley De Souza  | MBA em Tecnologia para Negócios (Data Science e Big Data)
