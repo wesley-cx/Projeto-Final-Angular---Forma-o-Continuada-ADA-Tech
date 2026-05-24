@@ -1,5 +1,5 @@
 Tecnologias Utilizadas
-Angular (Standalone Components): Arquitetura moderna baseada em componentes independentes.
+Angular: Arquitetura moderna baseada em componentes independentes.
 
 TypeScript: Garantindo tipagem forte e escalabilidade.
 
@@ -9,7 +9,7 @@ CSS Flexbox: Estrutura visual responsiva e organizada.
 
 LocalStorage: Persistência de dados local para manter o histórico de lançamentos.
 
-🛠️ Funcionalidades Principais
+🛠️ Funcionalidades Principais: 
 Dashboard Financeiro: Resumo dinâmico de Saldo Atual, Entradas e Saídas.
 
 Gestão de Lançamentos: Formulário validado para inclusão e exclusão de transações.
